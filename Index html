@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2>ShopName</h2>
+    </nav>
+    <section class="product-details">
+        <div class="image-section">
+            <img src="product.jpg" id="main-image" alt="Product" class="active">
+            <div class="thumbnails">
+                <img src="product.jpg
